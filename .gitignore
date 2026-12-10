@@ -1,0 +1,3 @@
+*.npz
+.vscode/
+__pycache__/
