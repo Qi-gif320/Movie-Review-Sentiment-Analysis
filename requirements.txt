@@ -1,3 +1,5 @@
 streamlit
 joblib
+pandas
+plotly
 scikit-learn==1.7.1
